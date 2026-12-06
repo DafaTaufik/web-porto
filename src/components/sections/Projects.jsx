@@ -437,7 +437,7 @@ export default function Projects() {
           <h2 className="relative z-[1] m-0 font-HWT font-normal uppercase text-[clamp(56px,9vw,128px)] leading-[0.98] tracking-[0.005em]">
             <span className={MASK}>
               <span data-line className="block">
-                THINGS
+                WHAT
               </span>
             </span>
             <span className={MASK}>
