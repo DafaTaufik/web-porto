@@ -11,7 +11,7 @@ export const ProfessionalExperienceData = [
       "Developed new features for Moni POS using Kotlin, Java, and Golang, including pending QRIS payment, and menu management (CRUD) with options such as toppings or sizes on the Create Transaction page.",
       "Redesigned the Transaction History, Sales Recap, Transaction, Login, and Cart screens in Moni POS.",
       "Built the online order screens and mobile notifications in Moni POS, integrated with a Socket.IO-based self-order system.",
-      "Centralized printing logic in Moni POS into a single reusable print module that supports 3 EDC printer models, eliminating duplicate printing code across Create Transaction, Sales Recap, and Transaction History.",
+      "Centralized printing logic in Moni POS into a single reusable print function that supports 3 EDC printer models, eliminating duplicate printing code across Create Transaction, Sales Recap, and Transaction History.",
       "Contributed to the development of an HRIS application with features for location-based attendance tracking, salary information, leave management, and cash advance requests.",
     ],
     technologies: ["Kotlin", "Java", "Golang", "Android", "Socket.IO"],

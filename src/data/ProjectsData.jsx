@@ -4,6 +4,8 @@ import rekapanCover3 from "../assets/Image/project/rekapan/Cover 3 - Transaction
 import rekapanBrand from "../assets/Image/project/rekapan/Gallery 1 - Brand + loading@1x.png";
 import rekapanN8n from "../assets/Image/project/rekapan/Gallery 2 - n8n workflow@1x.png";
 import rekapanTransactions from "../assets/Image/project/rekapan/Gallery 3 - Transactions@1x.png";
+import rekapanLogin from "../assets/Image/project/rekapan/Gallery 4 - Login + empty day@1x.png";
+import rekapanDateRange from "../assets/Image/project/rekapan/Gallery 5 - Date range@1x.png";
 
 import umoviezCover1 from "../assets/Image/project/umoviez/Cover 1 - Desktop + Mobile@1x.png";
 import umoviezCover2 from "../assets/Image/project/umoviez/Cover 2 - Mobile@1x.png";
@@ -105,12 +107,14 @@ const PROJECTS = [
     sections: SECTION_PLACEHOLDERS,
     images: [rekapanCover1, rekapanCover2, rekapanCover3],
     gallery: [
-      { src: rekapanCover1, alt: "Rekapan cover with logo and loading screen", caption: "Cover 1", ratio: "16/10", col: 0 },
       { src: rekapanBrand, alt: "Rekapan brand and loading screen", caption: "Brand and loading", ratio: "9/16", col: 0 },
+      { src: rekapanCover1, alt: "Rekapan cover with logo and loading screen", caption: "Cover 1", ratio: "16/10", col: 0 },
+      { src: rekapanDateRange, alt: "Rekapan date range picker", caption: "Date range", ratio: "9/16", col: 0 },
+      { src: rekapanCover2, alt: "Rekapan cover for n8n workflow", caption: "Cover 2", ratio: "16/10", col: 1 },
       { src: rekapanTransactions, alt: "Rekapan transaction list per branch", caption: "Transactions", ratio: "9/16", col: 1 },
       { src: rekapanCover3, alt: "Rekapan cover for transactions", caption: "Cover 3", ratio: "16/10", col: 1 },
-      { src: rekapanCover2, alt: "Rekapan cover for n8n workflow", caption: "Cover 2", ratio: "16/10", col: 2 },
       { src: rekapanN8n, alt: "Rekapan n8n automation workflow", caption: "n8n workflow", ratio: "9/16", col: 2 },
+      { src: rekapanLogin, alt: "Rekapan login and empty day screen", caption: "Login and empty day", ratio: "9/16", col: 2 },
     ],
   },
 
