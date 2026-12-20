@@ -18,6 +18,8 @@ import creativeJago from "../assets/Courses/creative_jago.png";
 import hciaAi from "../assets/Courses/hcia_ai.png";
 import intermediatePython from "../assets/Courses/intermediate_python.png";
 import introPython from "../assets/Courses/intro_python.png";
+import itSpecialistPdf from "../assets/Courses/IT-Specialist_Dafa_Taufik_Al_Latief_.pdf";
+import itSpecialistThumb from "../assets/Courses/thumbnails/it_specialist_software_dev.jpg";
 
 /**
  * @typedef {Object} Certificate
@@ -37,6 +39,19 @@ import introPython from "../assets/Courses/intro_python.png";
 
 /** @type {Certificate[]} */
 export const CoursesData = [
+  {
+    platform: "Certiport",
+    title: "IT Specialist - Software Development",
+    date: "May 21, 2026",
+    tags: ["Software Development", "Certification"],
+    type: "pdf",
+    file: "IT-Specialist_Dafa_Taufik_Al_Latief_.pdf",
+    src: itSpecialistPdf,
+    thumb: itSpecialistThumb,
+    credentialId: "hqSE-4wbK",
+    validUntil: "May 21, 2031",
+    verifyUrl: "https://www.credly.com/badges/32d61072-b84a-4975-b61a-4b0ca4c2af41/linked_in_profile",
+  },
   {
     platform: "Dicoding",
     title: "Belajar Fundamental Aplikasi Android",
